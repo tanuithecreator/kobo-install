@@ -1,3 +1,5 @@
+> **Verst fork notice** — this branch (`verst/main`) is an internal fork of [kobotoolbox/kobo-install](https://github.com/kobotoolbox/kobo-install) maintained by Verst Carbon for the Verst Forms product. Upstream is tracked as the `upstream` remote.
+
 The purpose of the script is to install KoboToolbox in minutes without messing with configuration files.
 It prompts the user to answer some questions to create configuration files automatically and to start docker containers based on [`kobo-docker`](https://github.com/kobotoolbox/kobo-docker "").
 
