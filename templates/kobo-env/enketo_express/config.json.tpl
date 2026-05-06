@@ -1,7 +1,7 @@
 {
-    "app name": "Enketo Express for KoboToolbox",
+    "app name": "Enketo Express for Verst Forms",
     "linked form and data server": {
-        "name": "KoboToolbox",
+        "name": "Verst Forms",
         "server url": "",
         "api key": "${ENKETO_API_KEY}"
     },
