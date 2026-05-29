@@ -17,7 +17,11 @@ AI_INSIGHTS_ENABLED=False
 AI_INSIGHTS_PROVIDER=mock
 
 # Model id passed to the Anthropic SDK when provider=anthropic.
-# Leave blank to inherit the in-code default (claude-opus-4-7).
+# Leave blank to inherit the in-code default (claude-sonnet-4-6).
+# Override examples:
+#   claude-opus-4-7              — highest quality, ~5x the cost of Sonnet
+#   claude-sonnet-4-6            — default; right balance of quality + cost
+#   claude-haiku-4-5-20251001    — cost-floor pilots; quality drops noticeably
 AI_INSIGHTS_MODEL=
 
 # Anthropic API key. Never commit a real value. Prefer setting this via the
